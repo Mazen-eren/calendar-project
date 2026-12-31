@@ -54,3 +54,25 @@ p{
   text-wrap: pretty;
 
 }
+
+
+.demo {
+  display: flex;
+}
+
+
+.square1,square2,square3{
+  width: 100px;
+  height: 100px;
+  color: white;
+}
+
+.square1{
+  background-color: red;
+}
+.square2{
+  background-color: blue;
+}
+.square3{
+  background-color: green;
+}
